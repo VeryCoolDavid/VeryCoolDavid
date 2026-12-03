@@ -3,9 +3,9 @@
 <!--                            HEADER                            -->
 <!-- ============================================================ -->
 <div align="center">
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%"/>
 
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm David Debbarma</h1>
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" />
+# I'm David Debbarma
 
 #### Software Engineer · Backend & Full-Stack Engineering
 
@@ -36,7 +36,7 @@
 <!-- ============================================================ -->
 
 
-## 👋 Who I Am
+## Who I Am
 
 I'm a Computer Science Engineer specializing in backend engineering and full-stack development. I build web applications using **Python, JavaScript, TypeScript, React, Next.js, Node.js, Express.js and FastAPI, with PostgreSQL and MongoDB** for data management. My experience also includes **Redis, Docker** and designing **REST APIs**.
 
@@ -46,13 +46,13 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 <!-- ============================================================ -->
 <!--                  CURRENTLY BUILDING / LEARNING               -->
 <!-- ============================================================ -->
-## 🔭 Currently Building & Learning
+## Currently Building & Learning
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛠️ Building
+### Building
 - Full-stack web applications with React, Node.js, Express.js & TypeScript
 - Backend services and RESTful APIs
 - Database-driven applications using MongoDB and PostgreSQL
@@ -61,7 +61,7 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Learning & Exploring
+### Learning & Exploring
 - Python for AI/ML
 - Redis & Caching for performance optimization
 - Docker & Containerization for application deployment
@@ -76,7 +76,7 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 <!-- ============================================================ -->
 <!--                          TECH STACK                          -->
 <!-- ============================================================ -->
-## 🧰 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -125,6 +125,10 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 
 ###  _"Focused on building efficient applications and well-structured backend systems."_
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=VeryCoolDavid&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F2998061%3Fv%3D4" alt="dd stack visual" />
+</p>
+
 </div>
 
 
@@ -134,7 +138,7 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 <!-- ============================================================ -->
 <!--                     CONTRIBUTION SNAKE                       -->
 <!-- ============================================================ -->
-### 🐍 Watch My Contributions Get Eaten
+### Watch My Contributions Get Eaten
 
 <div align="center">
 
@@ -163,4 +167,6 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 <div align="center">
 
 **_Thanks for visiting!  `git follow`[🔗](https://github.com/VeryCoolDavid) to stay updated with future commits, projects and experiments._**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
 </div>
