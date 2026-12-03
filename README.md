@@ -3,9 +3,10 @@
 <!--                            HEADER                            -->
 <!-- ============================================================ -->
 <div align="center">
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%"/>
 
 # I'm David Debbarma
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%"/>
 
 #### Software Engineer · Backend & Full-Stack Engineering
 
@@ -166,7 +167,7 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 <!-- ============================================================ -->
 <div align="center">
 
-**_Thanks for visiting!  `git follow`[🔗](https://github.com/VeryCoolDavid) to stay updated with future commits, projects and experiments._**
+**_Thanks for visiting! [🔗](https://github.com/VeryCoolDavid) `git follow` and lets make something useful!_**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
 </div>
