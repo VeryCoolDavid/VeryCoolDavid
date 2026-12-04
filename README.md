@@ -4,11 +4,13 @@
 <!-- ============================================================ -->
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Hi+I'm+David+Debbarma" alt="Typing SVG" />
-</a>
+# I'm David Debbarma
 
 #### Software Engineer · Backend & Full-Stack Engineering
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Building+Full-Stack+Applications;Backend+Engineering+%26+API+Development;Scalable+%26+Efficient+Web+Applications" alt="Typing SVG" />
+</a>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%"/>
 
@@ -125,7 +127,7 @@ Beyond development, I have a foundation in data structures and algorithms, compu
 ###  _"Focused on building efficient applications and well-structured backend systems."_
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=VeryCoolDavid&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F2998061%3Fv%3D4" alt="dd stack visual" />
+  <img src="https://www.gitskins.com/api/section/stack?username=VeryCoolDavid&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F2998061%3Fv%3D4" alt="David stack visual" />
 </p>
 
 </div>
