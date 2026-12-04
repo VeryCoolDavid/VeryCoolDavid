@@ -6,9 +6,9 @@
 
 # I'm David Debbarma
 
-#### Software Engineer · Backend & Full-Stack Engineering
-
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%"/>
+
+#### Software Engineer · Backend & Full-Stack Engineering
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Building+Full-Stack+Applications;Backend+Engineering+%26+API+Development;Scalable+%26+Efficient+Web+Applications" alt="Typing SVG" />
