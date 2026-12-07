@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=2000&color=FFFFFF&center=true&vCenter=true&width=750&height=40&repeat=false&lines=I'm+David+Debbarma" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=FFFFFF&center=true&vCenter=true&width=750&height=40&repeat=false&lines=I'm+David+Debbarma" alt="Typing SVG"/>
 </a>
 
 #### Software Engineer · Backend & Full-Stack Engineering
